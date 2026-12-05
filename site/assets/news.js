@@ -15,6 +15,33 @@
 
 const NEWS = /*NEWS:START*/[
   {
+    "data": "2026-12-05",
+    "cat": "Scadenze",
+    "titolo": "Rottamazione delle cartelle di Comuni e Regioni: domande entro il 15 dicembre 2026",
+    "sintesi": "Entro il 15 dicembre 2026 si può chiedere la definizione agevolata delle cartelle di Regioni ed enti locali aderenti affidate ad AdER tra il 2000 e il 2023: niente sanzioni, interessi e aggio, pagamento dal 31 marzo 2027 anche in 54 rate.",
+    "slug": "rottamazione-cartelle-enti-territoriali-domande-entro-15-dicembre-2026",
+    "url": "news/rottamazione-cartelle-enti-territoriali-domande-entro-15-dicembre-2026.html",
+    "fonte": "Il Sole 24 Ore (fonte di settore)"
+  },
+  {
+    "data": "2026-12-05",
+    "cat": "Normativa",
+    "titolo": "Manovra 2027, la proposta di exit tax per chi trasferisce la residenza all'estero",
+    "sintesi": "Il disegno di legge di bilancio 2027 propone di tassare, al trasferimento della residenza all'estero dal 2027, le plusvalenze maturate sulle attività finanziarie delle persone fisiche con patrimoni di almeno 800.000 euro, con possibilità di differimento e acconto del 50%.",
+    "slug": "manovra-2027-proposta-exit-tax-persone-fisiche-trasferimento-residenza",
+    "url": "news/manovra-2027-proposta-exit-tax-persone-fisiche-trasferimento-residenza.html",
+    "fonte": "Camera dei Deputati"
+  },
+  {
+    "data": "2026-12-05",
+    "cat": "Normativa",
+    "titolo": "Detrazione IVA e fattura ricevuta dopo: la Corte UE annulla la sentenza T-689/24",
+    "sintesi": "Secondo la stampa specializzata, la Corte di giustizia UE ha annullato la sentenza del Tribunale T-689/24: la detrazione IVA si esercita quando si ha anche la fattura. Divise le letture sulle conseguenze per la norma italiana.",
+    "slug": "detrazione-iva-fattura-ricevuta-dopo-corte-ue-c-167-26-annulla-t-689-24",
+    "url": "news/detrazione-iva-fattura-ricevuta-dopo-corte-ue-c-167-26-annulla-t-689-24.html",
+    "fonte": "FISCOeTASSE (fonte di settore)"
+  },
+  {
     "data": "2026-11-24",
     "cat": "Normativa",
     "titolo": "Manovra 2027, la proposta: Tobin tax raddoppiata, 0,8% sulle azioni dal 2027",
