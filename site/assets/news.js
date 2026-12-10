@@ -15,6 +15,33 @@
 
 const NEWS = /*NEWS:START*/[
   {
+    "data": "2026-12-10",
+    "cat": "Scadenze",
+    "titolo": "TFR, acconto dell'imposta sostitutiva sulla rivalutazione entro il 16 dicembre 2026",
+    "sintesi": "Secondo Eutekne, i datori di lavoro sostituti d'imposta versano entro il 16 dicembre 2026 l'acconto dell'imposta sostitutiva del 17% sul 90% delle rivalutazioni del TFR; il saldo scade il 16 febbraio 2027.",
+    "slug": "tfr-acconto-imposta-sostitutiva-rivalutazione-16-dicembre-2026",
+    "url": "news/tfr-acconto-imposta-sostitutiva-rivalutazione-16-dicembre-2026.html",
+    "fonte": "Eutekne (fonte di settore)"
+  },
+  {
+    "data": "2026-12-10",
+    "cat": "Normativa",
+    "titolo": "IVA e regimi OSS: in Gazzetta il D.Lgs. 227/2026, nuove regole dal 1° gennaio 2027",
+    "sintesi": "Il D.Lgs. 18 novembre 2026, n. 227, pubblicato il 7 dicembre, modifica il Testo unico IVA su regimi OSS, vendite a distanza intraunionali e franchigia transfrontaliera. Si applica alle operazioni dal 1° gennaio 2027.",
+    "slug": "iva-oss-vendite-a-distanza-dlgs-227-2026-modifiche-testo-unico-iva-dal-2027",
+    "url": "news/iva-oss-vendite-a-distanza-dlgs-227-2026-modifiche-testo-unico-iva-dal-2027.html",
+    "fonte": "Gazzetta Ufficiale"
+  },
+  {
+    "data": "2026-12-10",
+    "cat": "Scadenze",
+    "titolo": "Acconto IVA 2026 entro il 28 dicembre: i tre metodi di calcolo e i codici tributo",
+    "sintesi": "L'acconto IVA 2026 si versa entro lunedì 28 dicembre. Secondo la stampa specializzata si può scegliere tra metodo storico e previsionale (88%) o analitico (100%); sotto 103,29 euro non è dovuto.",
+    "slug": "acconto-iva-2026-entro-28-dicembre-calcolo-codici-tributo",
+    "url": "news/acconto-iva-2026-entro-28-dicembre-calcolo-codici-tributo.html",
+    "fonte": "FISCOeTASSE (fonte di settore)"
+  },
+  {
     "data": "2026-12-05",
     "cat": "Scadenze",
     "titolo": "Rottamazione delle cartelle di Comuni e Regioni: domande entro il 15 dicembre 2026",
