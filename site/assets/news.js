@@ -15,6 +15,15 @@
 
 const NEWS = /*NEWS:START*/[
   {
+    "data": "2026-12-15",
+    "cat": "Agevolazioni",
+    "titolo": "ZES unica agricola 2026: alle PMI agricole spetta il 15,9983% del credito richiesto",
+    "sintesi": "Secondo ItaliaOggi e Fiscal Focus, un provvedimento dell'Agenzia delle Entrate dell'11 dicembre 2026 riduce il credito ZES unica agricola 2026 al 15,9983% del richiesto per le PMI agricole e forestali, perché le domande hanno superato le risorse.",
+    "slug": "zes-unica-agricola-2026-credito-fruibile-15-99-per-cento-pmi",
+    "url": "news/zes-unica-agricola-2026-credito-fruibile-15-99-per-cento-pmi.html",
+    "fonte": "ItaliaOggi (fonte di settore)"
+  },
+  {
     "data": "2026-12-10",
     "cat": "Scadenze",
     "titolo": "TFR, acconto dell'imposta sostitutiva sulla rivalutazione entro il 16 dicembre 2026",
