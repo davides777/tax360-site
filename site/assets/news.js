@@ -15,6 +15,24 @@
 
 const NEWS = /*NEWS:START*/[
   {
+    "data": "2026-12-20",
+    "cat": "Normativa",
+    "titolo": "Liti IVA, la Corte UE boccia la definizione agevolata del 2023 (causa C-308/25)",
+    "sintesi": "Secondo la stampa specializzata, la Corte di giustizia UE (C-308/25, 17/12/2026) ha giudicato contraria al diritto UE la definizione agevolata delle liti IVA della legge di bilancio 2023: le norme vanno disapplicate, ma i giudizi chiusi con giudicato non si riaprono in automatico.",
+    "slug": "liti-iva-definizione-agevolata-2023-corte-ue-c-308-25-disapplicata",
+    "url": "news/liti-iva-definizione-agevolata-2023-corte-ue-c-308-25-disapplicata.html",
+    "fonte": "ItaliaOggi (fonte di settore)"
+  },
+  {
+    "data": "2026-12-20",
+    "cat": "Normativa",
+    "titolo": "Interessi legali, dal 1° gennaio 2027 il tasso sale al 3,40%",
+    "sintesi": "Il decreto MEF del 14 dicembre 2026 porta il tasso degli interessi legali dall'1,60% al 3,40% annuo a partire dal 1° gennaio 2027.",
+    "slug": "interessi-legali-2027-tasso-3-40-per-cento-dm-14-dicembre-2026",
+    "url": "news/interessi-legali-2027-tasso-3-40-per-cento-dm-14-dicembre-2026.html",
+    "fonte": "Ministero dell'Economia e delle Finanze / Gazzetta Ufficiale"
+  },
+  {
     "data": "2026-12-15",
     "cat": "Agevolazioni",
     "titolo": "ZES unica agricola 2026: alle PMI agricole spetta il 15,9983% del credito richiesto",
