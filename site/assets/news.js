@@ -15,6 +15,33 @@
 
 const NEWS = /*NEWS:START*/[
   {
+    "data": "2026-12-25",
+    "cat": "Normativa",
+    "titolo": "Trust, imposta di donazione pagata al conferimento: approvato il modello dell'Agenzia delle Entrate",
+    "sintesi": "Secondo ItaliaOggi e Fiscal Focus, con il provvedimento del 22 dicembre 2026 l'Agenzia delle Entrate ha approvato il modello per esercitare l'opzione di pagare l'imposta di donazione sul trust al momento del conferimento dei beni.",
+    "slug": "trust-imposta-donazione-al-conferimento-modello-provvedimento-22-dicembre-2026",
+    "url": "news/trust-imposta-donazione-al-conferimento-modello-provvedimento-22-dicembre-2026.html",
+    "fonte": "ItaliaOggi (fonte di settore)"
+  },
+  {
+    "data": "2026-12-25",
+    "cat": "Agevolazioni",
+    "titolo": "Transizione 5.0, contributo alle imprese escluse: domande di erogazione entro il 15 aprile 2027",
+    "sintesi": "Pubblicato l'elenco delle imprese ammesse al contributo per gli esclusi da Transizione 5.0: le domande di erogazione si presentano sul portale GSE dal 16 dicembre 2026 al 15 aprile 2027.",
+    "slug": "transizione-5-0-contributo-imprese-escluse-domande-entro-15-aprile-2027",
+    "url": "news/transizione-5-0-contributo-imprese-escluse-domande-entro-15-aprile-2027.html",
+    "fonte": "MIMIT / Gazzetta Ufficiale"
+  },
+  {
+    "data": "2026-12-25",
+    "cat": "Scadenze",
+    "titolo": "Fringe benefit auto aziendali 2027: in Gazzetta Ufficiale le nuove tabelle ACI",
+    "sintesi": "L'Agenzia delle Entrate ha pubblicato in Gazzetta Ufficiale le tabelle ACI dei costi chilometrici per il 2027, da usare per calcolare il fringe benefit di auto e moto aziendali in uso promiscuo.",
+    "slug": "tabelle-aci-2027-fringe-benefit-auto-aziendali-gazzetta-ufficiale",
+    "url": "news/tabelle-aci-2027-fringe-benefit-auto-aziendali-gazzetta-ufficiale.html",
+    "fonte": "Agenzia delle Entrate"
+  },
+  {
     "data": "2026-12-20",
     "cat": "Normativa",
     "titolo": "Liti IVA, la Corte UE boccia la definizione agevolata del 2023 (causa C-308/25)",
