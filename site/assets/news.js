@@ -15,6 +15,15 @@
 
 const NEWS = /*NEWS:START*/[
   {
+    "data": "2026-12-31",
+    "cat": "Normativa",
+    "titolo": "Legge di bilancio 2027 in Gazzetta: IRPEF al 33% fino a 55.000 euro e forfettario a 100.000 euro",
+    "sintesi": "Con la legge 30 dicembre 2026, n. 242, in vigore dal 1° gennaio 2027, diventano definitivi lo scaglione IRPEF al 33% fino a 55.000 euro per il 2027 e il limite di 100.000 euro per il regime forfettario ai fini delle imposte sui redditi.",
+    "slug": "legge-bilancio-2027-gazzetta-irpef-33-fino-55000-forfettario-100000",
+    "url": "news/legge-bilancio-2027-gazzetta-irpef-33-fino-55000-forfettario-100000.html",
+    "fonte": "Gazzetta Ufficiale"
+  },
+  {
     "data": "2026-12-25",
     "cat": "Normativa",
     "titolo": "Trust, imposta di donazione pagata al conferimento: approvato il modello dell'Agenzia delle Entrate",
